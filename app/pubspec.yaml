@@ -1,0 +1,33 @@
+name: yoin
+description: Yoin 余韻 - offline speech-to-text (Windows + Android)
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  file_picker: ^8.0.0
+  share_plus: ^10.0.0
+  path_provider: ^2.1.4
+  ffi: ^2.1.0
+  shared_preferences: ^2.3.2
+  drift: ^2.32.1
+  sqlite3_flutter_libs: ^0.6.0+eol
+  record: ^6.2.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.15.1
+  drift_dev: 2.32.1

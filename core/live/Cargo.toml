@@ -1,0 +1,12 @@
+[package]
+name = "yoin-live"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Live transcription pipeline: mono, resample, worker thread, bounded channel, cancel"
+
+[dependencies]
+yoin-engine = { path = "../engine" }
+yoin-audio = { path = "../audio" }

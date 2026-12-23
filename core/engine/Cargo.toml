@@ -1,0 +1,17 @@
+[package]
+name = "yoin-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "SttEngine abstraction for Yoin; tinyasr backend is feature-gated"
+
+[features]
+default = []
+# Real backend: links libtinyasr.a (see build.rs and docs/BUILDING.md). Default builds need nothing from tinyasr.
+tinyasr = []
+
+[dependencies]
+thiserror.workspace = true
+serde_json = "1"

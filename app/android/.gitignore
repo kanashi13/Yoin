@@ -1,0 +1,29 @@
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
+
+# Local build and IDE files
+.gradle/
+build/
+.cxx/
+*.iml
+
+# Local backups
+*.backup
+*.bak-*
+*.signing-backup
+*.test-backup
+*.pre-github-backup
+yoin-icon-backup-*/
+
+# Local configuration
+local.properties
+key.properties

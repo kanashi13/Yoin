@@ -1,0 +1,42 @@
+# Build artifacts
+**/target/
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+coverage/
+
+# Model assets and caches
+/models-cache/
+*.tzf
+*.onnx
+
+# Runtime output
+/logs/
+
+# Keep source samples if they are part of the project.
+# Ignore only generated output, not samples by default.
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and signing keys
+*.keystore
+*.jks
+*.p12
+*.pem
+
+# Local backups
+*.bak-*
+*.backup
+*.signing-backup
+**/yoin-icon-backup-*/
+*.pre-github-backup

@@ -1,0 +1,23 @@
+[package]
+name = "yoin-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Command-line tool for Yoin: transcribe files and compute WER"
+
+[[bin]]
+name = "yoin"
+path = "src/main.rs"
+
+[features]
+# Real engine. Needs the tinyasr submodule: git submodule update --init
+tinyasr = ["yoin-engine/tinyasr"]
+
+[dependencies]
+yoin-text = { path = "../text" }
+yoin-engine = { path = "../engine" }
+yoin-audio = { path = "../audio" }
+yoin-models = { path = "../models" }
+clap = { version = "4", features = ["derive"] }

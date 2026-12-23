@@ -1,0 +1,13 @@
+[package]
+name = "yoin-models"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Model manifest, SHA-256 verification and local cache for Yoin"
+
+[dependencies]
+sha2 = "0.10"
+flate2 = "1"
+thiserror.workspace = true
